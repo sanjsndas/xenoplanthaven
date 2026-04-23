@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Xeno Plant Haven | Terms of Service & Stewardship</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: elegant green vibe -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fef7;
+      color: #1a3a2b;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .quote-text {
+      font-family: 'Playfair Display', serif;
+    }
+
+    :root {
+      --deep-forest: #0e3d2b;
+      --sage: #a8c3a3;
+      --moss: #6c9e6b;
+      --light-mint: #e2f0e0;
+      --cream: #fefae6;
+      --warm-gray: #4a5b4e;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header & nav */
+    header {
+      background: var(--deep-forest);
+      color: white;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .logo span {
+      color: #cbe6b0;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #f0f7e6;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+      border-bottom: 1px solid transparent;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #cbe6b0;
+      color: #e3ffcf;
+    }
+
+    /* terms hero */
+    .terms-hero {
+      background: linear-gradient(115deg, #ddebd6 0%, #c8dfbe 100%);
+      padding: 60px 0 50px;
+    }
+    .terms-hero-content {
+      text-align: center;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+    .terms-hero h1 {
+      font-size: 3rem;
+      color: #0a3624;
+      margin-bottom: 16px;
+    }
+    .terms-hero p {
+      font-size: 1.2rem;
+      color: #2a5a3e;
+    }
+
+    /* sections */
+    section {
+      padding: 60px 0;
+      border-bottom: 1px solid rgba(108,158,107,0.2);
+    }
+    .section-title {
+      font-size: 2.2rem;
+      margin-bottom: 24px;
+      color: #0e3d2b;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: var(--moss);
+      margin-top: 8px;
+      border-radius: 4px;
+    }
+    .legal-card {
+      background: white;
+      border-radius: 32px;
+      padding: 32px 36px;
+      margin: 36px 0;
+      box-shadow: 0 12px 28px rgba(0,20,0,0.03);
+      border: 1px solid #e2efde;
+    }
+    .legal-card h3 {
+      font-size: 1.7rem;
+      margin-bottom: 20px;
+      color: #1d5a3c;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .legal-card h3 i {
+      color: var(--moss);
+      font-size: 1.8rem;
+    }
+    .legal-card p, .legal-card li {
+      margin-bottom: 1rem;
+      color: #2a4b38;
+    }
+    .legal-card ul, .legal-card ol {
+      margin-left: 1.8rem;
+      margin-bottom: 1.2rem;
+    }
+    .legal-card li {
+      margin-bottom: 0.5rem;
+    }
+    .highlight-box {
+      background: #eef6ea;
+      border-left: 6px solid var(--moss);
+      padding: 20px 28px;
+      border-radius: 24px;
+      margin: 28px 0;
+    }
+    .badge-green {
+      background: var(--deep-forest);
+      color: #e3ffcf;
+      border-radius: 60px;
+      padding: 6px 16px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+    .last-updated {
+      text-align: right;
+      font-style: italic;
+      color: #4e6d58;
+      margin-top: 20px;
+      font-size: 0.85rem;
+    }
+
+    /* footer */
+    footer {
+      background: #0f2f21;
+      color: #d4e6cf;
+      padding: 50px 0 30px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h4 {
+      font-size: 1.2rem;
+      margin-bottom: 18px;
+      color: #e5ffd9;
+    }
+    .footer-col p, .footer-col i {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .copyright {
+      text-align: center;
+      border-top: 1px solid #2e6146;
+      padding-top: 30px;
+      font-size: 0.85rem;
+    }
+    a {
+      color: #cce7c2;
+      text-decoration: none;
+    }
+    @media (max-width: 780px) {
+      .terms-hero h1 { font-size: 2.2rem; }
+      .legal-card { padding: 24px 20px; }
+      .container { padding: 0 20px; }
+      .legal-card h3 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo">Xeno<span>Plant Haven</span> 🌿</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html" style="border-bottom-color: #cbe6b0;">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="terms-hero">
+    <div class="container terms-hero-content">
+      <h1>Terms of Stewardship</h1>
+      <p>Our shared agreement for growing ethically, accessing knowledge, and nurturing community — rooted in transparency and mutual respect.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- introduction & legal foundation -->
+    <div class="legal-card">
+      <h3><i class="fas fa-seedling"></i> The Xeno Pledge & Terms of Service</h3>
+      <p>Welcome to Xeno Plant Haven ("we", "us", "our", or "the Haven"). By accessing our website (<a href="#" style="color: #3c7844;">www.xenoplanthaven.com</a>), using our digital encyclopedia, purchasing plants, seeds, or goods, or participating in our workshops and community forums, you agree to be bound by these Terms of Service (“Terms”). Our mission is rooted in regenerative ecology, open education, and responsible gardening. These Terms reflect that ethos: they protect you, our community, and the living ecosystems we cherish. Please read carefully.</p>
+      <div class="highlight-box">
+        <i class="fas fa-leaf" style="color: #4c8b4a; margin-right: 10px;"></i> <strong>Good faith gardening:</strong> We believe in fairness, honesty, and a shared love for the earth. Any violation of these terms harms the collective, and we reserve rights to maintain a safe, respectful green space for all.
+      </div>
+      <div class="last-updated">Last updated: April 21, 2026</div>
+    </div>
+
+    <!-- 1. use of content & open library -->
+    <section>
+      <h2 class="section-title">1. Our Living Encyclopedia & Intellectual Soil</h2>
+      <div class="legal-card">
+        <h3><i class="fas fa-book-open"></i> 78,000+ Words of Open Knowledge</h3>
+        <p>All original content on this website — including articles, guides, growing calendars, illustrations, and the "Xeno Plant Library" (collectively, the "Educational Content") — is the intellectual property of Xeno Plant Haven unless otherwise noted. However, we embrace the spirit of copyleft for personal and regenerative use: you may download, print, and share excerpts for non-commercial, educational, or home gardening purposes, provided you give clear attribution to "Xeno Plant Haven" and include a link to our website. You may <strong>not</strong> republish entire guides or compile our content into paid products without explicit written permission.</p>
+        <ul>
+          <li><i class="fas fa-check-circle" style="color: #548c4a;"></i> <strong>Permitted:</strong> Sharing articles on social media with credit, using our planting charts in community gardens, referencing our research in school projects.</li>
+          <li><i class="fas fa-times-circle" style="color: #b35f4b;"></i> <strong>Prohibited:</strong> Scraping our entire database, selling our growing guides as your own, or using our content for AI training without consent.</li>
+        </ul>
+        <p>We also incorporate some Creative Commons or public domain botanical illustrations; those are marked accordingly. Our goal is to nurture knowledge, not restrict it.</p>
+      </div>
+    </section>
+
+    <!-- 2. products, plants, and purchase policies -->
+    <section>
+      <h2 class="section-title">2. Seeds, Plants & Goods: A Regenerative Transaction</h2>
+      <div class="legal-card">
+        <h3><i class="fas fa-shopping-bag"></i> Ethical Commerce & Living Products</h3>
+        <p>When you purchase plants, seeds, compost, tools, or any physical item from Xeno Plant Haven (online or at our nursery), you enter into a relationship with a living entity. We guarantee that all plant material is organically grown, pest-free to the best of our ability, and shipped with care. However, due to the nature of living goods and varying growing conditions, we cannot guarantee survival after delivery — though we provide detailed care guides with every order. If a plant arrives damaged or diseased, please contact us within 48 hours with photos; we will replace or refund at our discretion.</p>
+        <div class="highlight-box">
+          <i class="fas fa-truck"></i> <strong>Shipping & biosecurity:</strong> We ship only to regions where it is legal to import our plants/seeds. Some rare species may be restricted; you are responsible for complying with your local agricultural regulations. We never use synthetic pesticides and package in 100% plastic-reduced or recycled materials.
+        </div>
+        <p><strong>Returns & exchanges:</strong> Non-plant items (tools, books, pottery) can be returned within 14 days for store credit, unused condition. Seeds are non-returnable due to viability, but we guarantee fresh, high-germination stock — if you have a germination issue, let us grow with you to troubleshoot.</p>
+        <p><i class="fas fa-credit-card"></i> All payments processed securely. We never store full credit card information. By placing an order, you confirm you are at least 18 years old or have parental permission.</p>
+      </div>
+    </section>
+
+    <!-- 3. community standards & digital behavior -->
+    <section>
+      <h2 class="section-title">3. The Greenhouse Forum & Community Conduct</h2>
+      <div class="legal-card">
+        <h3><i class="fas fa-users"></i> Cultivating Respectful Dialogue</h3>
+        <p>Our online platforms — including blog comments, social media, workshop chats, and future community forums — are dedicated spaces for learning, sharing victories (and plant failures), and mutual support. By participating, you agree to:</p>
+        <ul>
+          <li>Treat all members with kindness, empathy, and ecological mindfulness. Harassment, hate speech, trolling, or spam will result in immediate ban.</li>
+          <li>Share accurate gardening information to the best of your ability; avoid dangerous advice regarding foraged plants or toxic substances.</li>
+          <li>Respect intellectual property: do not post proprietary content from other growers without permission.</li>
+        </ul>
+        <p>Xeno Plant Haven reserves the right to moderate, edit, or remove any user-generated content that violates these standards. We also reserve the right to terminate accounts that repeatedly break our community guidelines.</p>
+        <p><i class="fas fa-shield-alt"></i> We are not responsible for any third-party links or advice posted by users; always cross-reference with trusted sources. That said, we foster a culture of shared wisdom — report any issues to hello@xenoplanthaven.com.</p>
+      </div>
+    </section>
+
+    <!-- 4. privacy + cookies summary (referencing policies) -->
+    <section>
+      <h2 class="section-title">4. Privacy & Data — Your Roots Are Protected</h2>
+      <div class="legal-card">
+        <h3><i class="fas fa-lock"></i> Respecting Digital & Physical Boundaries</h3>
+        <p>Your privacy matters as much as healthy soil. Our <a href="privacy.html" style="color:#2f7840; text-decoration: underline;">Privacy Policy</a> and <a href="cookies.html" style="color:#2f7840; text-decoration: underline;">Cookies Policy</a> are integral parts of these Terms. By using our website, you consent to the collection of basic data (e.g., IP address, browsing behavior) to improve user experience and analytics. We never sell personal data to third parties. For email newsletters, you can unsubscribe at any time. For purchases, we collect necessary shipping details; those are stored securely and never misused.</p>
+        <p>If you reside in the EU or California, you have additional rights regarding access, deletion, and portability of your data. Exercise those rights via our contact page.</p>
+        <div class="highlight-box">
+          <i class="fas fa-cookie-bite"></i> <strong>Cookies:</strong> We use functional and analytical cookies (no invasive tracking). By continuing to browse, you accept our cookie use. Manage preferences in your browser settings.
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. disclaimer & limitation of liability -->
+    <section>
+      <h2 class="section-title">5. Gardening Wisdom & Liability Disclaimer</h2>
+      <div class="legal-card">
+        <h3><i class="fas fa-exclamation-triangle"></i> Use At Your Own Green Thumb</h3>
+        <p>The content provided by Xeno Plant Haven — including horticultural advice, DIY recipes, herbal uses, and soil building methods — is for informational and educational purposes only. While we strive for accuracy, gardening involves variables: climate, micro-ecosystems, and individual plant responses. We are not liable for crop failure, allergic reactions, or any damages resulting from following our advice. Always test new practices on a small scale and consult local extension services when necessary. Additionally, some wild plants can be toxic; never ingest a plant based solely on our description without expert verification.</p>
+        <p><strong>No professional medical or agricultural guarantee:</strong> Information about companion planting or herbal properties is traditional knowledge, not medical prescription. For health concerns, consult a physician.</p>
+        <p>To the fullest extent permitted by law, Xeno Plant Haven disclaims all warranties, express or implied, regarding our digital content and physical products (except as required by consumer protection laws). Our total liability for any claim arising from your use of the site or purchase shall not exceed the amount you paid us in the previous six months.</p>
+      </div>
+    </section>
+
+    <!-- 6. workshops, events, and in-person policies -->
+    <section>
+      <h2 class="section-title">6. In-Person Gatherings & Nursery Visits</h2>
+      <div class="legal-card">
+        <h3><i class="fas fa-hands-helping"></i> Stewardship on Sacred Land</h3>
+        <p>When you attend a workshop, volunteer day, or visit our nursery at 142 Evergreen Lane, you agree to respect the land, the plants, and other participants. We enforce a “leave no trace” ethic, and we require all visitors to follow safety guidelines (e.g., closed-toe shoes for compost demos, no picking without permission). Tickets for paid workshops are non-refundable within 7 days of the event, but you may transfer to another person. In case of extreme weather, we will reschedule or credit your fee.</p>
+        <p>By entering our property, you assume all risks associated with outdoor activities (uneven terrain, insects, pollen). We are not liable for personal injury, though we maintain basic first aid and encourage mindfulness. Photography may occur during public events for promotional purposes; opt-out by notifying staff.</p>
+      </div>
+    </section>
+
+    <!-- 7. modifications, termination, and governing law -->
+    <section>
+      <h2 class="section-title">7. Amendments & Legal Framework</h2>
+      <div class="legal-card">
+        <h3><i class="fas fa-gavel"></i> Evolving with Integrity</h3>
+        <p>We may update these Terms from time to time to reflect changes in our practices, legal requirements, or community needs. The "Last updated" date at the top of this page indicates the latest revision. Material changes will be communicated via email or a banner on our homepage. Your continued use of our services after changes constitutes acceptance of the new Terms.</p>
+        <p>These Terms are governed by the laws of the State of California, without regard to conflict-of-law principles. Any dispute arising from these Terms or your use of our website shall be resolved exclusively in the state or federal courts located in Garden Valley County, California. However, we encourage informal resolution — reach out to us first, and we’ll do our best to find a restorative solution.</p>
+        <p><i class="fas fa-envelope-open-text"></i> For any questions regarding these Terms, contact our legal steward: <strong>legal@xenoplanthaven.com</strong> or mail to: Xeno Plant Haven, ATTN: Terms, 142 Evergreen Lane, Garden Valley, CA 95688.</p>
+      </div>
+    </section>
+
+    <!-- 8. additional acknowledgments / whole agreement -->
+    <div class="legal-card">
+      <h3><i class="fas fa-handshake"></i> Whole Agreement & Green Blessings</h3>
+      <p>These Terms, together with our Privacy Policy and Cookies Policy, constitute the entire agreement between you and Xeno Plant Haven regarding your use of our website, products, and services. If any provision is found unenforceable, the remaining provisions remain in full force. Our failure to enforce a right does not waive that right. We thank you for being part of a movement that places Earth and ethics at the center. Now go sow something beautiful.</p>
+      <div style="background: #eef3ea; border-radius: 28px; padding: 24px; margin-top: 30px; text-align: center;">
+        <i class="fas fa-tree" style="font-size: 2rem; color: #497c44;"></i>
+        <p style="margin-top: 12px;"><strong>“To garden is to believe in tomorrow.”</strong> — Xeno Plant Haven collective</p>
+      </div>
+      <div class="last-updated" style="margin-top: 25px;">🌱 Version 2.6 — In harmony with the Living Earth.</div>
+    </div>
+
+    <!-- additional link block back to policies -->
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; margin: 40px 0 60px;">
+      <a href="privacy.html" style="background: #e2f0dc; padding: 12px 28px; border-radius: 40px; color: #1e523b; font-weight: 600; text-decoration: none;"><i class="fas fa-user-secret"></i> Privacy Policy</a>
+      <a href="cookies.html" style="background: #e2f0dc; padding: 12px 28px; border-radius: 40px; color: #1e523b; font-weight: 600; text-decoration: none;"><i class="fas fa-cookie"></i> Cookies Policy</a>
+      <a href="contact.html" style="background: #e2f0dc; padding: 12px 28px; border-radius: 40px; color: #1e523b; font-weight: 600; text-decoration: none;"><i class="fas fa-leaf"></i> Contact Stewards</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <div class="footer-col">
+      <h4>Xeno Plant Haven</h4>
+      <p><i class="fas fa-map-marker-alt"></i> 142 Evergreen Lane, Garden Valley, CA 95688, United States</p>
+      <p><i class="fas fa-phone-alt"></i> +1 (800) 234-LEAF (5323)</p>
+      <p><i class="fas fa-envelope"></i> hello@xenoplanthaven.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>Green Hours</h4>
+      <p>Mon–Sat: 9:00 AM – 6:00 PM</p>
+      <p>Sunday: 10:00 AM – 4:00 PM (Plant meditation hours)</p>
+      <p><i class="fab fa-instagram"></i> @xenoplanthaven &nbsp;|&nbsp; <i class="fab fa-pinterest"></i> gardenxeno</p>
+    </div>
+    <div class="footer-col">
+      <h4>Plant Stewardship</h4>
+      <p>Zero-pesticide pledge | 100% organic | Free workshops every first Saturday.</p>
+      <p>📍 Visit our nursery: 142 Evergreen Lane (Open to public)</p>
+    </div>
+  </div>
+  <div class="container copyright">
+    <p>&copy; 2026 Xeno Plant Haven — Cultivating Earth's Future. All content rooted in regenerative love.</p>
+  </div>
+</footer>
+</body>
+</html>

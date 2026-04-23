@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Xeno Plant Haven | Privacy Policy – Rooted in Trust</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fef7;
+      color: #1a3a2b;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .quote-text {
+      font-family: 'Playfair Display', serif;
+    }
+
+    :root {
+      --deep-forest: #0e3d2b;
+      --sage: #a8c3a3;
+      --moss: #6c9e6b;
+      --light-mint: #e2f0e0;
+      --cream: #fefae6;
+      --warm-gray: #4a5b4e;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header identical to contact page */
+    header {
+      background: var(--deep-forest);
+      color: white;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .logo span {
+      color: #cbe6b0;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #f0f7e6;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+      border-bottom: 1px solid transparent;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #cbe6b0;
+      color: #e3ffcf;
+    }
+
+    /* hero section */
+    .privacy-hero {
+      background: linear-gradient(115deg, #e2f0dd 0%, #cde5c5 100%);
+      padding: 48px 0 56px;
+    }
+    .privacy-hero h1 {
+      font-size: 3rem;
+      color: #0a3624;
+      margin-bottom: 16px;
+    }
+    .privacy-hero p {
+      font-size: 1.2rem;
+      color: #2c553e;
+      max-width: 720px;
+    }
+
+    /* main content panel */
+    .privacy-card {
+      background: white;
+      border-radius: 36px;
+      margin: 60px auto;
+      padding: 48px 40px;
+      box-shadow: 0 20px 40px rgba(0, 32, 0, 0.05);
+      border: 1px solid #ddebe0;
+    }
+
+    .privacy-card h2 {
+      font-size: 1.8rem;
+      color: var(--deep-forest);
+      margin-top: 32px;
+      margin-bottom: 16px;
+      border-left: 5px solid var(--moss);
+      padding-left: 20px;
+    }
+    .privacy-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .privacy-card h3 {
+      font-size: 1.3rem;
+      margin: 24px 0 12px;
+      color: #236b4c;
+    }
+    .privacy-card p {
+      margin-bottom: 16px;
+      color: #2a4a37;
+      font-weight: 400;
+    }
+    .privacy-card ul, .privacy-card ol {
+      margin: 16px 0 20px 28px;
+      color: #2a4a37;
+    }
+    .privacy-card li {
+      margin: 10px 0;
+    }
+    .privacy-card a {
+      color: var(--moss);
+      text-decoration: underline;
+      font-weight: 500;
+    }
+    .privacy-card a:hover {
+      color: var(--deep-forest);
+    }
+    .highlight-box {
+      background: var(--light-mint);
+      padding: 24px 28px;
+      border-radius: 28px;
+      margin: 28px 0;
+      border-left: 4px solid var(--moss);
+    }
+    .effective-date {
+      font-style: italic;
+      background: #fef5e0;
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 60px;
+      font-size: 0.85rem;
+      margin-bottom: 20px;
+    }
+    .badge-green {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--sage);
+      color: #1f4d38;
+      padding: 6px 14px;
+      border-radius: 80px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    footer {
+      background: #0f2f21;
+      color: #d4e6cf;
+      padding: 50px 0 30px;
+      margin-top: 20px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h4 {
+      font-size: 1.2rem;
+      margin-bottom: 18px;
+      color: #e5ffd9;
+    }
+    .footer-col p, .footer-col i {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .copyright {
+      text-align: center;
+      border-top: 1px solid #2e6146;
+      padding-top: 30px;
+      font-size: 0.85rem;
+    }
+    a {
+      color: #cce7c2;
+      text-decoration: none;
+    }
+    @media (max-width: 780px) {
+      .privacy-hero h1 { font-size: 2rem; }
+      .privacy-card { padding: 28px 20px; }
+      .container { padding: 0 20px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo">Xeno<span>Plant Haven</span> 🌿</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="privacy-hero">
+    <div class="container">
+      <h1>Privacy Policy 🌸</h1>
+      <p>Your trust grows with us. At Xeno Plant Haven, we honor your personal data as we honor the soil — with transparency, care, and deep respect. This policy explains what information we collect, how we use it, and how we safeguard your green journey.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="privacy-card">
+      <div class="effective-date">
+        <i class="fas fa-leaf"></i> Effective date: April 1, 2026 | Last updated: April 21, 2026
+      </div>
+      
+      <h2>1. Information We Gather — The Seeds We Sow</h2>
+      <p>To nurture your experience and serve you better, we may collect the following categories of personal information:</p>
+      <ul>
+        <li><strong>🌱 Contact Details:</strong> Name, email address, phone number, postal address (when you place an order, sign up for workshops, or contact us via our botanical form).</li>
+        <li><strong>🌿 Communication Data:</strong> Messages you share through our contact forms, newsletter subscriptions, or plant care requests.</li>
+        <li><strong>🍃 Technical Data:</strong> IP address, browser type, device identifiers, and how you interact with our website (via anonymized analytics) — to help us improve the green sanctuary online.</li>
+        <li><strong>🌻 Transactional Data:</strong> If you purchase plants, tickets to events, or donate, we keep records of purchases for legal and service fulfillment (payment details are handled by secure third-party gateways).</li>
+      </ul>
+      
+      <h2>2. How We Use Your Information — Tending the Garden</h2>
+      <p>We process your data only for legitimate purposes rooted in our mission. Typical uses include:</p>
+      <ul>
+        <li>Responding to your inquiries and providing plant care guidance.</li>
+        <li>Sending updates about workshops, seasonal sales, and regenerative gardening tips (you can unsubscribe anytime).</li>
+        <li>Processing registrations, nursery pickup orders, or membership perks.</li>
+        <li>Improving our website experience and understanding which plants or services our community loves.</li>
+        <li>Complying with legal obligations (e.g., tax records, safety recalls).</li>
+      </ul>
+      <div class="highlight-box">
+        <i class="fas fa-seedling" style="margin-right: 10px; color: var(--moss);"></i> <strong>Our green promise:</strong> We will never sell, rent, or trade your personal information to third parties for marketing purposes. Your data stays within the Xeno ecosystem, shared only with trusted service partners (e.g., email delivery, payment processors) under strict confidentiality agreements.
+      </div>
+      
+      <h2>3. Legal Basis for Processing (GDPR & CCPA aligned)</h2>
+      <p>Depending on your location, we rely on one or more legal grounds: your consent (e.g., newsletter signup), contract fulfillment (e.g., processing your order), legitimate interests (improving our services without overriding your rights), and legal compliance. California residents have the right to know, delete, and opt-out of data “sales” (we do not sell data). For any data requests, please email <a href="mailto:privacy@xenoplanthaven.com">privacy@xenoplanthaven.com</a>.</p>
+      
+      <h2>4. Cookies & Similar Technologies — Tiny Pollinators</h2>
+      <p>Like many websites, we use cookies to enhance functionality, remember preferences, and analyze traffic. These small text files help us see which pages are most loved and ensure the site runs smoothly. You can manage cookie preferences via our <a href="cookies.html">Cookie Policy</a> or your browser settings. Essential cookies do not require consent; optional analytics & marketing cookies are enabled only after your permission.</p>
+      
+      <h2>5. How Long We Keep Your Data — Seasonal Cycles</h2>
+      <p>We retain personal information only as long as necessary for the purposes outlined. For example:</p>
+      <ul>
+        <li>Contact form inquiries: up to 24 months after last interaction.</li>
+        <li>Purchase records: 7 years for tax/accounting requirements.</li>
+        <li>Newsletter data: until you unsubscribe or request deletion.</li>
+      </ul>
+      <p>After retention periods expire, we anonymize or securely delete your data.</p>
+      
+      <h2>6. Data Security — Fortifying the Greenhouse</h2>
+      <p>We implement industry-standard safeguards: encrypted connections (SSL/TLS), access controls, routine vulnerability scans, and staff training. While no internet transmission is 100% secure, we strive to protect your data with the same devotion we protect heirloom seeds. In case of a breach, we will notify affected individuals and authorities as required by law.</p>
+      
+      <h2>7. Third-Party Links & Services</h2>
+      <p>Our website may link to external resources (e.g., partner nurseries, gardening forums). Xeno Plant Haven is not responsible for the privacy practices of those sites. We encourage you to read their policies before sharing information.</p>
+      
+      <h2>8. Your Privacy Rights — Your Voice in the Grove</h2>
+      <p>Depending on where you live, you may have the following rights:</p>
+      <ul>
+        <li><strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
+        <li><strong>Rectification:</strong> Correct inaccurate or incomplete information.</li>
+        <li><strong>Erasure (Right to be forgotten):</strong> Ask us to delete your data under certain conditions.</li>
+        <li><strong>Restriction & Portability:</strong> Limit processing or receive a machine-readable copy.</li>
+        <li><strong>Opt-out of marketing:</strong> Unsubscribe via link in emails or by contacting us.</li>
+      </ul>
+      <p>To exercise any right, please reach out to <strong>Data Protection Steward</strong> at <a href="mailto:privacy@xenoplanthaven.com" style="color: #0e3d2b;">privacy@xenoplanthaven.com</a> or mail to 142 Evergreen Lane, Garden Valley, CA 95688. We will respond within 30 days. No fee will be charged unless the request is manifestly unfounded.</p>
+      
+      <div class="highlight-box">
+        <i class="fas fa-globe-americas"></i> <strong>International Data Transfers</strong><br>
+        Our nursery is based in the United States, but we welcome plant lovers from all over the world. If you are located outside the US, your information may be transferred to and processed in the US. We ensure appropriate safeguards (e.g., Standard Contractual Clauses) are in place to protect your data according to this policy.
+      </div>
+      
+      <h2>9. Children’s Privacy — Little Sprouts</h2>
+      <p>Our website is intended for general audiences and does not knowingly collect personal data from children under 13. If you are a parent or guardian and believe your child has provided us with information, contact us and we will promptly delete it.</p>
+      
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>As our community grows and legal standards evolve, we may update this policy. Any material changes will be communicated via a prominent notice on this page or by email. The “Effective date” at the top of this page indicates when the latest version was published. We encourage you to review it periodically.</p>
+      
+      <h2>11. Contact Our Root Stewards</h2>
+      <p>If you have any questions, concerns, or just wish to chat about plant data ethics, please reach out:</p>
+      <p><i class="fas fa-envelope"></i> <strong>Email:</strong> <a href="mailto:privacy@xenoplanthaven.com">privacy@xenoplanthaven.com</a><br>
+      <i class="fas fa-phone-alt"></i> <strong>Phone:</strong> +1 (800) 234-LEAF (5323) ext. 5<br>
+      <i class="fas fa-paper-plane"></i> <strong>Postal:</strong> Xeno Plant Haven — Privacy Office, 142 Evergreen Lane, Garden Valley, CA 95688, USA</p>
+      <p>For EU residents, you also have the right to lodge a complaint with your local Data Protection Authority.</p>
+      
+      <div style="margin-top: 44px; border-top: 2px dotted #cde0d4; padding-top: 28px; text-align: center;">
+        <span class="badge-green"><i class="fas fa-hand-holding-heart"></i> Transparency grown with care</span>
+        <p style="margin-top: 18px; font-size: 0.9rem;">By using our website, you acknowledge that you have read and understood this Privacy Policy. Together, let's keep the digital garden safe and flourishing.</p>
+      </div>
+    </div>
+    
+    <!-- Additional unique snippet: environmental commitment to privacy -->
+    <div style="background: #eef5ea; border-radius: 28px; padding: 24px; margin-bottom: 60px; text-align: center;">
+      <i class="fas fa-recycle" style="font-size: 2rem; color: var(--moss); margin-bottom: 12px; display: block;"></i>
+      <h3 style="color: var(--deep-forest);">Our Eco-Privacy Pledge</h3>
+      <p>Just as we practice zero-waste in our nursery, we strive to minimize data retention and collect only what’s essential. We never use dark patterns or sell your data — ever. Your digital footprint is respected like a rare orchid.</p>
+      <p><i class="fas fa-tree"></i> 1 tree planted for every data subject request we process (through our reforestation partner).</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <div class="footer-col">
+      <h4>Xeno Plant Haven</h4>
+      <p><i class="fas fa-map-marker-alt"></i> 142 Evergreen Lane, Garden Valley, CA 95688, United States</p>
+      <p><i class="fas fa-phone-alt"></i> +1 (800) 234-LEAF (5323)</p>
+      <p><i class="fas fa-envelope"></i> hello@xenoplanthaven.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>Green Hours</h4>
+      <p>Mon–Sat: 9:00 AM – 6:00 PM</p>
+      <p>Sunday: 10:00 AM – 4:00 PM (Plant meditation hours)</p>
+      <p><i class="fab fa-instagram"></i> @xenoplanthaven &nbsp;|&nbsp; <i class="fab fa-pinterest"></i> gardenxeno</p>
+    </div>
+    <div class="footer-col">
+      <h4>Plant Stewardship</h4>
+      <p>Zero-pesticide pledge | 100% organic | Free workshops every first Saturday.</p>
+      <p>📍 Visit our nursery: 142 Evergreen Lane (Open to public)</p>
+    </div>
+  </div>
+  <div class="container copyright">
+    <p>&copy; 2026 Xeno Plant Haven — Cultivating Earth's Future. This Privacy Policy is part of our commitment to transparency and ethical growth.</p>
+  </div>
+</footer>
+
+<!-- optional small script for any interactive element (no mandatory changes) -->
+<script>
+  // simple console greeting for privacy minded folks
+  console.log("🌿 Xeno Plant Haven respects your privacy. Your data is safe with us.");
+</script>
+</body>
+</html>

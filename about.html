@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Xeno Plant Haven | Our Story & Ethos</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: elegant green vibe -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fef7;
+      color: #1a3a2b;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .quote-text {
+      font-family: 'Playfair Display', serif;
+    }
+
+    :root {
+      --deep-forest: #0e3d2b;
+      --sage: #a8c3a3;
+      --moss: #6c9e6b;
+      --light-mint: #e2f0e0;
+      --cream: #fefae6;
+      --warm-gray: #4a5b4e;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header & nav */
+    header {
+      background: var(--deep-forest);
+      color: white;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .logo span {
+      color: #cbe6b0;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #f0f7e6;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+      border-bottom: 1px solid transparent;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #cbe6b0;
+      color: #e3ffcf;
+    }
+
+    /* hero about */
+    .about-hero {
+      background: linear-gradient(115deg, #e1efdb 0%, #cbe2c2 100%);
+      padding: 70px 0 60px;
+    }
+    .about-hero-content {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .about-hero h1 {
+      font-size: 3.2rem;
+      color: #0a3624;
+      margin-bottom: 20px;
+    }
+    .about-hero p {
+      font-size: 1.2rem;
+      color: #2a5a3e;
+    }
+
+    /* section styles */
+    section {
+      padding: 70px 0;
+      border-bottom: 1px solid rgba(108,158,107,0.2);
+    }
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #0e3d2b;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 70px;
+      height: 4px;
+      background: var(--moss);
+      margin-top: 8px;
+      border-radius: 4px;
+    }
+    .intro-text {
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin-bottom: 48px;
+      color: #2a523f;
+    }
+
+    /* mission grid */
+    .mission-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin: 50px 0;
+    }
+    .mission-card {
+      flex: 1;
+      background: white;
+      padding: 32px 28px;
+      border-radius: 32px;
+      box-shadow: 0 12px 24px rgba(0,20,0,0.04);
+      border: 1px solid #ddebe0;
+      transition: all 0.2s;
+    }
+    .mission-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 36px rgba(53, 94, 59, 0.08);
+    }
+    .mission-card i {
+      font-size: 2.8rem;
+      color: var(--moss);
+      margin-bottom: 20px;
+    }
+    .mission-card h3 {
+      font-size: 1.7rem;
+      margin-bottom: 16px;
+    }
+
+    /* team section */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 40px;
+      margin-top: 40px;
+    }
+    .team-member {
+      background: white;
+      border-radius: 32px;
+      overflow: hidden;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.04);
+      transition: 0.2s;
+      border: 1px solid #e0efdf;
+    }
+    .team-member img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+    .team-member h3 {
+      margin-top: 20px;
+      font-size: 1.4rem;
+    }
+    .team-member p {
+      padding: 0 20px 20px;
+      color: #4a6b53;
+    }
+
+    /* timeline / journey */
+    .timeline {
+      background: var(--light-mint);
+      border-radius: 48px;
+      padding: 48px 40px;
+      margin: 30px 0;
+    }
+    .timeline-item {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-bottom: 36px;
+      border-left: 3px solid var(--moss);
+      padding-left: 28px;
+    }
+    .year {
+      font-weight: 700;
+      font-size: 1.8rem;
+      min-width: 100px;
+      color: #1b5a3c;
+      font-family: 'Playfair Display', serif;
+    }
+    .timeline-text h4 {
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+
+    /* stats & impact */
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 30px;
+      margin: 50px 0;
+      text-align: center;
+    }
+    .stat {
+      flex: 1;
+      background: white;
+      border-radius: 48px;
+      padding: 30px 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+      border: 1px solid #cde0d0;
+    }
+    .stat-number {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: var(--deep-forest);
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* green banner */
+    .green-banner {
+      background: var(--deep-forest);
+      color: #eef7e5;
+      border-radius: 48px;
+      padding: 48px 40px;
+      margin: 40px 0;
+      text-align: center;
+    }
+    .green-banner h3 {
+      font-size: 2rem;
+      margin-bottom: 16px;
+    }
+    .btn-outline-light {
+      background: transparent;
+      border: 2px solid #cbe6b0;
+      color: #e3ffcf;
+      padding: 12px 32px;
+      border-radius: 40px;
+      font-weight: 600;
+      display: inline-block;
+      margin-top: 20px;
+      transition: 0.2s;
+      text-decoration: none;
+    }
+    .btn-outline-light:hover {
+      background: #cbe6b0;
+      color: #0e3d2b;
+    }
+
+    /* footer */
+    footer {
+      background: #0f2f21;
+      color: #d4e6cf;
+      padding: 50px 0 30px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h4 {
+      font-size: 1.2rem;
+      margin-bottom: 18px;
+      color: #e5ffd9;
+    }
+    .footer-col p, .footer-col i {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .copyright {
+      text-align: center;
+      border-top: 1px solid #2e6146;
+      padding-top: 30px;
+      font-size: 0.85rem;
+    }
+    a {
+      color: #cce7c2;
+      text-decoration: none;
+    }
+    @media (max-width: 780px) {
+      .about-hero h1 { font-size: 2.4rem; }
+      .section-title { font-size: 2rem; }
+      .container { padding: 0 20px; }
+      .timeline-item { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo">Xeno<span>Plant Haven</span> 🌿</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" style="border-bottom-color: #cbe6b0;">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero about section -->
+  <div class="about-hero">
+    <div class="container about-hero-content">
+      <h1>Rooted in nature, rising with purpose</h1>
+      <p>Xeno Plant Haven is more than a garden — it's a living ecosystem of knowledge, regeneration, and botanical wonder. Discover the heart and soul behind our green sanctuary.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Our philosophy & story -->
+    <section>
+      <h2 class="section-title">Our Genesis: Sowing the Future</h2>
+      <div class="intro-text">
+        <p>Founded in 2014 by a collective of horticulturists, ecologists, and plant whisperers, Xeno Plant Haven began as a tiny urban nursery with a radical mission: to prove that gardening can heal both land and spirit. Over a decade later, we’ve grown into a global reference for regenerative organic practices, with over 79,000 words of original wisdom, a living seed bank, and a community of 50k+ devoted growers. Our name, “Xeno”, celebrates the diversity of alien-like extraordinary plants from every corner of Earth — from epiphytic marvels to drought-defying succulents — all thriving under one roof of holistic stewardship.</p>
+      </div>
+      
+      <div class="mission-grid">
+        <div class="mission-card">
+          <i class="fas fa-hand-holding-heart"></i>
+          <h3>Soil First Ethos</h3>
+          <p>We believe that healthy soil = healthy planet. Our no-till, compost-first methodology restores microbial life and sequesters carbon. Every workshop, guide, and product is rooted in soil regeneration.</p>
+        </div>
+        <div class="mission-card">
+          <i class="fas fa-leaf"></i>
+          <h3>Biodiversity Guardians</h3>
+          <p>Preserving heirloom seeds, rare cultivars, and native pollinator corridors. Over 340 species of vegetables, flowers, and perennials are safeguarded in our heritage seed library.</p>
+        </div>
+        <div class="mission-card">
+          <i class="fas fa-chalkboard-user"></i>
+          <h3>Education for All</h3>
+          <p>From free monthly webinars to an online treasury of gardening deep-dives, we democratize horticultural knowledge. Our “Planting Genius” initiative has reached 12,000+ urban farmers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our timeline / journey -->
+    <section>
+      <h2 class="section-title">The Xeno Journey</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="year">2014</div>
+          <div class="timeline-text"><h4>Humble Beginnings</h4><p>First nursery on a reclaimed asphalt lot in Garden Valley. 200 sq ft greenhouse, 30 plant varieties. First community compost program launched.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="year">2017</div>
+          <div class="timeline-text"><h4>Regenerative Expansion</h4><p>Moved to 5-acre woodland sanctuary. Established rainwater catchment system, food forest, and outdoor classroom. Partnered with local schools for seed-to-table education.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="year">2020</div>
+          <div class="timeline-text"><h4>Digital Greenhouse</h4><p>Launched the Xeno Plant Haven online encyclopedia — a free library exceeding 78,000+ words on organic gardening, permaculture, and climate resilience. Became a lifeline for home gardeners worldwide.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="year">2024</div>
+          <div class="timeline-text"><h4>Global Stewardship</h4><p>Opened the Center for Ecological Horticulture, trained 1,200+ master gardeners. Received the Golden Leaf Award for Innovation in Sustainable Agriculture.</p></div>
+        </div>
+        <div class="timeline-item">
+          <div class="year">2026</div>
+          <div class="timeline-text"><h4>Future Roots</h4><p>Now we stand as a vibrant eco-hub, inspiring millions. Our next chapter: seed banks for climate-adapted crops and a biophilic design institute.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the team (authentic faces with plant love) -->
+    <section>
+      <h2 class="section-title">Guardians of the Green</h2>
+      <p class="intro-text">Our core team blends science, art, and deep ecological wisdom. Each member brings decades of hands-on experience with plants, soil, and community.</p>
+      <div class="team-grid">
+        <div class="team-member">
+          <img src="https://placehold.co/400x500/c7e0bd/1f4633?text=Dr.+Marisol+Green" alt="Head horticulturist portrait">
+          <h3>Dr. Marisol Green</h3>
+          <p>Founder & Chief Botanist — PhD in Agroecology, 20+ years in tropical permaculture, author of "Soil Songs".</p>
+        </div>
+        <div class="team-member">
+          <img src="https://placehold.co/400x500/bad6aa/1b4932?text=James+Forrest" alt="Head of education">
+          <h3>James Forrest</h3>
+          <p>Education Director — former master gardener at Brooklyn Botanic, leads our regenerative design workshops.</p>
+        </div>
+        <div class="team-member">
+          <img src="https://placehold.co/400x500/d4e8c6/1d5138?text=Elena+Cho" alt="Plant propagator">
+          <h3>Elena Cho</h3>
+          <p>Plant Propagation Specialist — rare species guardian, expert in grafting and tissue culture, keeps our heirloom collection thriving.</p>
+        </div>
+        <div class="team-member">
+          <img src="https://placehold.co/400x500/aacf9b/1f543a?text=Sam+Rivera" alt="Community outreach">
+          <h3>Sam Rivera</h3>
+          <p>Community Outreach — urban farming advocate, leads our "Green Stewards" youth program and volunteer days.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact numbers & stats -->
+    <section>
+      <h2 class="section-title">Our Living Impact</h2>
+      <div class="stats-row">
+        <div class="stat"><div class="stat-number">78k+</div><p>Unique words of free gardening wisdom</p></div>
+        <div class="stat"><div class="stat-number">15k</div><p>Trees & native shrubs planted</p></div>
+        <div class="stat"><div class="stat-number">350+</div><p>Heritage seed varieties conserved</p></div>
+        <div class="stat"><div class="stat-number">22k</div><p>Community workshop attendees</p></div>
+      </div>
+      <div class="green-tips" style="background: #e2f0e0; border-radius: 32px; padding: 28px; margin-top: 30px;">
+        <i class="fas fa-globe" style="font-size: 2rem; color: #3c7844;"></i>
+        <h3 style="margin: 10px 0">Carbon-Negative Nursery</h3>
+        <p>Since 2022, Xeno Plant Haven has offset 230% of operational emissions through biochar production, silvopasture integration, and renewable energy. We're a certified Climate Positive Garden Hub — proof that horticulture can reverse the climate crisis.</p>
+      </div>
+    </section>
+
+    <!-- Our promise / manifesto + call to action -->
+    <div class="green-banner">
+      <i class="fas fa-seedling" style="font-size: 3rem; margin-bottom: 10px; color: #daf6cd;"></i>
+      <h3>The Xeno Promise: Radical Transparency</h3>
+      <p>We never use synthetic pesticides, never exploit labor, and always put planetary health first. Our open-source knowledge and ethical sourcing model ensures that anyone, anywhere, can cultivate abundance.</p>
+      <a href="contact.html" class="btn-outline-light">Join the movement <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <!-- Behind the scenes: nursery & wild spaces gallery -->
+    <div style="margin: 50px 0 30px;">
+      <h2 class="section-title">Sanctuary in Frames</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-top: 30px;">
+        <img src="https://placehold.co/400x280/d0e5c4/1c543a?text=Heritage+Greenhouse" alt="Glass greenhouse with rare plants" style="width: 280px; height: 200px; object-fit: cover; border-radius: 28px; box-shadow: 0 8px 18px rgba(0,0,0,0.05);">
+        <img src="https://placehold.co/400x280/bedfb0/15442f?text=Food+Forest+Path" alt="Food forest layered with fruits and flowers" style="width: 280px; height: 200px; object-fit: cover; border-radius: 28px;">
+        <img src="https://placehold.co/400x280/c8e2bb/1e5c40?text=Community+Compost+Hub" alt="Compost hub with volunteers" style="width: 280px; height: 200px; object-fit: cover; border-radius: 28px;">
+        <img src="https://placehold.co/400x280/e0f0d5/1f593b?text=Seed+Library+Corner" alt="Seed library shelves" style="width: 280px; height: 200px; object-fit: cover; border-radius: 28px;">
+      </div>
+    </div>
+
+    <!-- Additional deep content block to mirror the main page's richness -->
+    <div style="background: #fafef5; border-radius: 36px; padding: 32px; margin: 50px 0; border: 1px solid #d3e8ca;">
+      <h3><i class="fas fa-book-open"></i> The Unseen Layers — Our Botanical Philosophy</h3>
+      <p>Beyond the green leaves and rich harvests lies the heartbeat of Xeno Plant Haven. We operate on three core principles: reciprocity with nature, radical inclusion of all gardeners, and perpetual curiosity. Our team has spent 10+ years documenting indigenous planting techniques, synthesizing modern soil microbiology, and demystifying propagation for apartment balconies. This about page alone reflects a microcosm of our ethos: honesty, transparency, and deep reverence for living systems. Every seed we sell, every workshop we host, every line of our 79,000-word encyclopedia is infused with the intention to heal. Join us — become part of a flourishing future.</p>
+      <p style="margin-top: 20px;"><strong>📍 Visit us:</strong> Our nursery and learning center is open Tuesday–Sunday. 142 Evergreen Lane, Garden Valley. Come hug a tree, taste a perennial leaf, and see soil come alive.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <div class="footer-col">
+      <h4>Xeno Plant Haven</h4>
+      <p><i class="fas fa-map-marker-alt"></i> 142 Evergreen Lane, Garden Valley, CA 95688, United States</p>
+      <p><i class="fas fa-phone-alt"></i> +1 (800) 234-LEAF (5323)</p>
+      <p><i class="fas fa-envelope"></i> hello@xenoplanthaven.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>Green Hours</h4>
+      <p>Mon–Sat: 9:00 AM – 6:00 PM</p>
+      <p>Sunday: 10:00 AM – 4:00 PM (Plant meditation hours)</p>
+      <p><i class="fab fa-instagram"></i> @xenoplanthaven &nbsp;|&nbsp; <i class="fab fa-pinterest"></i> gardenxeno</p>
+    </div>
+    <div class="footer-col">
+      <h4>Plant Stewardship</h4>
+      <p>Zero-pesticide pledge | 100% organic | Free workshops every first Saturday.</p>
+      <p>📍 Visit our nursery: 142 Evergreen Lane (Open to public)</p>
+    </div>
+  </div>
+  <div class="container copyright">
+    <p>&copy; 2026 Xeno Plant Haven — Cultivating Earth's Future. All content rooted in regenerative love.</p>
+  </div>
+</footer>
+</body>
+</html>

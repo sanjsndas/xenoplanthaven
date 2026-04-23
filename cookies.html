@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Xeno Plant Haven | Cookies Policy – Digital Nourishment</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9fef7;
+      color: #1a3a2b;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .quote-text {
+      font-family: 'Playfair Display', serif;
+    }
+
+    :root {
+      --deep-forest: #0e3d2b;
+      --sage: #a8c3a3;
+      --moss: #6c9e6b;
+      --light-mint: #e2f0e0;
+      --cream: #fefae6;
+      --warm-gray: #4a5b4e;
+      --honey: #f5e2b6;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* header identical to other pages */
+    header {
+      background: var(--deep-forest);
+      color: white;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    .logo span {
+      color: #cbe6b0;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #f0f7e6;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.2s;
+      border-bottom: 1px solid transparent;
+    }
+    .nav-links a:hover {
+      border-bottom-color: #cbe6b0;
+      color: #e3ffcf;
+    }
+
+    /* hero section with cookie theme */
+    .cookies-hero {
+      background: linear-gradient(125deg, #f3f0df 0%, #e2e6c3 100%);
+      padding: 48px 0 56px;
+    }
+    .cookies-hero h1 {
+      font-size: 3rem;
+      color: #0a3624;
+      margin-bottom: 16px;
+    }
+    .cookies-hero p {
+      font-size: 1.2rem;
+      color: #2c553e;
+      max-width: 720px;
+    }
+
+    /* main content panel */
+    .cookies-card {
+      background: white;
+      border-radius: 36px;
+      margin: 60px auto;
+      padding: 48px 40px;
+      box-shadow: 0 20px 40px rgba(0, 32, 0, 0.05);
+      border: 1px solid #ddebe0;
+    }
+
+    .cookies-card h2 {
+      font-size: 1.8rem;
+      color: var(--deep-forest);
+      margin-top: 40px;
+      margin-bottom: 16px;
+      border-left: 5px solid var(--moss);
+      padding-left: 20px;
+    }
+    .cookies-card h2:first-of-type {
+      margin-top: 0;
+    }
+    .cookies-card h3 {
+      font-size: 1.3rem;
+      margin: 28px 0 12px;
+      color: #236b4c;
+    }
+    .cookies-card p {
+      margin-bottom: 16px;
+      color: #2a4a37;
+      font-weight: 400;
+    }
+    .cookies-card ul, .cookies-card ol {
+      margin: 16px 0 20px 28px;
+      color: #2a4a37;
+    }
+    .cookies-card li {
+      margin: 10px 0;
+    }
+    .cookies-card a {
+      color: var(--moss);
+      text-decoration: underline;
+      font-weight: 500;
+    }
+    .cookies-card a:hover {
+      color: var(--deep-forest);
+    }
+    .highlight-box {
+      background: var(--light-mint);
+      padding: 24px 28px;
+      border-radius: 28px;
+      margin: 28px 0;
+      border-left: 4px solid var(--moss);
+    }
+    .cookie-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0 20px;
+      background: #fefef7;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    }
+    .cookie-table th, .cookie-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid #dde8df;
+    }
+    .cookie-table th {
+      background-color: #eef4ea;
+      font-weight: 700;
+      color: #0e3d2b;
+    }
+    .cookie-table tr:last-child td {
+      border-bottom: none;
+    }
+    .badge-cookie {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--sage);
+      color: #1f4d38;
+      padding: 6px 14px;
+      border-radius: 80px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .consent-panel {
+      background: #faf7eb;
+      border-radius: 28px;
+      padding: 24px 32px;
+      margin: 32px 0 20px;
+      text-align: center;
+      border: 1px solid #e2dbb6;
+    }
+    .btn-cookie {
+      background: var(--deep-forest);
+      border: none;
+      color: white;
+      padding: 10px 24px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 48px;
+      cursor: pointer;
+      transition: 0.2s;
+      font-family: 'Inter', sans-serif;
+      margin: 8px 8px 0 0;
+      display: inline-block;
+    }
+    .btn-cookie-outline {
+      background: transparent;
+      border: 1px solid var(--deep-forest);
+      color: var(--deep-forest);
+    }
+    .btn-cookie-outline:hover {
+      background: var(--deep-forest);
+      color: white;
+    }
+    .btn-cookie:hover {
+      background: #1f6043;
+      transform: translateY(-2px);
+    }
+    footer {
+      background: #0f2f21;
+      color: #d4e6cf;
+      padding: 50px 0 30px;
+      margin-top: 20px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h4 {
+      font-size: 1.2rem;
+      margin-bottom: 18px;
+      color: #e5ffd9;
+    }
+    .footer-col p, .footer-col i {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .copyright {
+      text-align: center;
+      border-top: 1px solid #2e6146;
+      padding-top: 30px;
+      font-size: 0.85rem;
+    }
+    a {
+      color: #cce7c2;
+      text-decoration: none;
+    }
+    @media (max-width: 780px) {
+      .cookies-hero h1 { font-size: 2rem; }
+      .cookies-card { padding: 28px 20px; }
+      .container { padding: 0 20px; }
+      .cookie-table th, .cookie-table td { padding: 10px 12px; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container header-flex">
+    <div class="logo">Xeno<span>Plant Haven</span> 🌿</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms Of Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookies.html">Cookies Policy</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="cookies-hero">
+    <div class="container">
+      <h1><i class="fas fa-cookie-bite"></i> Cookies Policy</h1>
+      <p>Just like a garden needs tiny helpers to flourish, our website uses cookies — small, friendly data morsels — to enhance your experience, remember your preferences, and help our digital ecosystem thrive. We believe in transparency from root to bloom.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="cookies-card">
+      <div class="effective-date" style="font-style: italic; background: #fef5e0; display: inline-block; padding: 6px 18px; border-radius: 60px; font-size: 0.85rem; margin-bottom: 20px;">
+        <i class="fas fa-seedling"></i> Last updated: April 21, 2026 | Applicable from: April 1, 2026
+      </div>
+      
+      <h2>What Are Cookies? (Think of them as digital pollinators 🐝)</h2>
+      <p>Cookies are tiny text files stored on your device when you visit a website. They help the site recognize you, remember your settings, analyze performance, and provide personalized content. At Xeno Plant Haven, we use them responsibly — never to intrude, only to cultivate a smoother, more delightful browsing experience.</p>
+      
+      <h2>Types of Cookies We Use — Our Garden Toolkit</h2>
+      <p>Just as you might use different tools for pruning, watering, and soil testing, we deploy various cookies with distinct roles:</p>
+      
+      <table class="cookie-table">
+        <thead>
+          <tr><th>Cookie Category</th><th>Purpose</th><th>Duration</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>🍪 Essential (Strictly Necessary)</strong></td><td>Enable core functions: page navigation, secure login, cart sessions, and form submissions. Without them, the site cannot perform basic tasks.</td><td>Session / persistent (few hours up to 1 year)</td></tr>
+          <tr><td><strong>📊 Performance & Analytics</strong></td><td>Help us understand how visitors interact with our pages (e.g., which plants are most viewed, workshop signup flow). We use aggregated data to improve our content.</td><td>Persistent (up to 2 years)</td></tr>
+          <tr><td><strong>🎨 Functional & Preferences</strong></td><td>Remember your choices like language preference, accessibility settings, or if you've already closed our seasonal popup.</td><td>Persistent (up to 1 year)</td></tr>
+          <tr><td><strong>🌿 Marketing & Retargeting (optional)</strong></td><td>Used to show relevant offers, plant inspiration, or event reminders across platforms. Only activated after your explicit consent.</td><td>Persistent (up to 90 days)</td></tr>
+        </tbody>
+      </table>
+      
+      <div class="highlight-box">
+        <i class="fas fa-shield-alt" style="margin-right: 10px; color: var(--moss);"></i> <strong>Your consent matters:</strong> Non-essential cookies (analytics, marketing) are placed only after you accept via our cookie banner. You can change your preferences at any time using the “Cookie Settings” button or by adjusting your browser controls.
+      </div>
+      
+      <h2>List of Specific Cookies We May Use</h2>
+      <p>Transparency is our root principle. Below are examples of the cookies that may be stored while you explore Xeno Plant Haven. Third-party services we integrate (like analytics or video content) may also set cookies on our behalf — each respects your privacy choices.</p>
+      <ul>
+        <li><strong>Xeno_session:</strong> Essential — maintains your active session while browsing our nursery catalog.</li>
+        <li><strong>preferences_saved:</strong> Functional — remembers your preferred font size or reduced-motion setting.</li>
+        <li><strong>ga_* (Google Analytics):</strong> Performance — anonymized tracking to count visits and traffic sources (enabled only with consent).</li>
+        <li><strong>_clck, _clsk (Microsoft Clarity):</strong> Heatmaps and session recordings to improve usability — anonymized and only after opt-in.</li>
+        <li><strong>cookie_consent_status:</strong> Essential — remembers your cookie choice so we don’t ask repeatedly.</li>
+      </ul>
+      
+      <h2>How to Manage & Remove Cookies — Your Gardening Shears ✂️</h2>
+      <p>You are always in control. Most browsers allow you to block, delete, or selectively disable cookies. However, disabling essential cookies may impact site functionality (like ordering plants or using the contact form). Below are quick guides:</p>
+      <ul>
+        <li><strong>Google Chrome:</strong> Settings → Privacy and Security → Third-party cookies → Block or allow.</li>
+        <li><strong>Mozilla Firefox:</strong> Options → Privacy & Security → Enhanced Tracking Protection → Custom.</li>
+        <li><strong>Safari:</strong> Preferences → Privacy → Block all cookies (not recommended for full experience).</li>
+        <li><strong>Microsoft Edge:</strong> Settings → Cookies and site permissions → Manage and delete cookies.</li>
+      </ul>
+      <p>Alternatively, you can opt-out of specific analytics providers via tools like the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics opt-out add-on</a>.</p>
+      
+      <div class="consent-panel" id="cookieConsentPanel">
+        <i class="fas fa-cookie" style="font-size: 2rem; color: var(--moss); margin-bottom: 8px; display: inline-block;"></i>
+        <h3 style="margin-bottom: 10px;">🍪 Your Cookie Preferences</h3>
+        <p>You can change your mind anytime. Use the buttons below to update your consent for analytics and marketing cookies. Essential cookies will always remain active to keep the site running smoothly.</p>
+        <div style="margin-top: 20px;">
+          <button id="acceptAllBtn" class="btn-cookie"><i class="fas fa-check-circle"></i> Accept All Cookies</button>
+          <button id="rejectNonEssentialBtn" class="btn-cookie btn-cookie-outline"><i class="fas fa-ban"></i> Reject Non-Essential</button>
+          <button id="manageSettingsBtn" class="btn-cookie btn-cookie-outline"><i class="fas fa-sliders-h"></i> Manage Settings</button>
+        </div>
+        <p style="font-size: 0.8rem; margin-top: 16px;">Your current status: <span id="consentStatusDisplay">not set</span> — preferences are stored locally.</p>
+      </div>
+      
+      <h2>Third-Party Cookies & Services — Our Trusted Partners</h2>
+      <p>We occasionally embed content from platforms like YouTube (plant care tutorials) or integrate social sharing features. These third parties may set their own cookies, governed by their respective policies. We recommend reviewing them: <a href="https://policies.google.com/technologies/cookies" target="_blank">Google</a> and <a href="https://www.facebook.com/policies/cookies/" target="_blank">Meta</a> for instance. Xeno Plant Haven does not control those cookies but limits integration to services that respect user privacy.</p>
+      
+      <div class="highlight-box">
+        <i class="fas fa-tree"></i> <strong>Eco-friendly cookie philosophy:</strong> We never use fingerprinting or invasive tracking. Our cookie data is anonymized whenever possible, and we refresh retention periods to respect minimal data principles.
+      </div>
+      
+      <h2>GDPR, CCPA & International Compliance</h2>
+      <p>If you reside in the European Economic Area, UK, or California, you have specific rights regarding cookies that constitute “data processing”. Our cookie banner complies with ePrivacy Directive and GDPR, obtaining explicit opt-in before non-essential cookies are placed. California residents can opt-out of “sale or sharing” of data via cookies — we do not sell personal information, but you may still disable tracking via our preference center or Global Privacy Control (GPC). For more details, see our <a href="privacy.html">Privacy Policy</a>.</p>
+      
+      <h2>Updates to This Cookies Policy</h2>
+      <p>From time to time, we may refine how we use cookies, for example when adding new features like a plant identifier tool. We’ll post the revised date at the top and notify users with a website notice if significant changes occur. Continued use of the site implies acceptance of the updated policy, but you can always withdraw consent via the mechanisms described above.</p>
+      
+      <h2>Still Curious? Let’s Chat 🌼</h2>
+      <p>Have questions about a specific cookie or our digital stewardship? Contact our Data Protection Steward:</p>
+      <p><i class="fas fa-envelope"></i> <strong>Email:</strong> <a href="mailto:privacy@xenoplanthaven.com">privacy@xenoplanthaven.com</a><br>
+      <i class="fas fa-leaf"></i> <strong>Mail:</strong> Xeno Plant Haven — Cookie Compliance, 142 Evergreen Lane, Garden Valley, CA 95688, USA</p>
+      
+      <div style="margin-top: 44px; border-top: 2px dotted #cde0d4; padding-top: 28px; text-align: center;">
+        <span class="badge-cookie"><i class="fas fa-cookie-bite"></i> crunchy on the outside, respectful inside</span>
+        <p style="margin-top: 18px; font-size: 0.9rem;">By continuing to use our website after managing your preferences, you agree to our use of cookies as described. Thank you for growing with us.</p>
+      </div>
+    </div>
+    
+    <!-- Additional educational panel: fun facts -->
+    <div style="background: #eef5ea; border-radius: 28px; padding: 24px; margin-bottom: 60px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between;">
+      <div style="flex: 1; min-width: 180px;">
+        <i class="fas fa-info-circle" style="font-size: 2rem; color: var(--moss);"></i>
+        <h3 style="color: var(--deep-forest); margin-top: 8px;">Did you know?</h3>
+        <p>Cookies have been around since 1994 — even longer than some of our rarest succulents! The name “cookie” comes from “magic cookie,” a computing term for a packet of data. No calories involved, just convenience.</p>
+      </div>
+      <div style="flex: 1; min-width: 180px;">
+        <i class="fas fa-hand-peace"></i>
+        <h3 style="color: var(--deep-forest); margin-top: 8px;">Your choices travel with you</h3>
+        <p>Cookie preferences are saved in your browser. If you clear your cache, you may be prompted again — but you can always re-set using the buttons above.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <div class="footer-col">
+      <h4>Xeno Plant Haven</h4>
+      <p><i class="fas fa-map-marker-alt"></i> 142 Evergreen Lane, Garden Valley, CA 95688, United States</p>
+      <p><i class="fas fa-phone-alt"></i> +1 (800) 234-LEAF (5323)</p>
+      <p><i class="fas fa-envelope"></i> hello@xenoplanthaven.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>Green Hours</h4>
+      <p>Mon–Sat: 9:00 AM – 6:00 PM</p>
+      <p>Sunday: 10:00 AM – 4:00 PM (Plant meditation hours)</p>
+      <p><i class="fab fa-instagram"></i> @xenoplanthaven &nbsp;|&nbsp; <i class="fab fa-pinterest"></i> gardenxeno</p>
+    </div>
+    <div class="footer-col">
+      <h4>Plant Stewardship</h4>
+      <p>Zero-pesticide pledge | 100% organic | Free workshops every first Saturday.</p>
+      <p>📍 Visit our nursery: 142 Evergreen Lane (Open to public)</p>
+    </div>
+  </div>
+  <div class="container copyright">
+    <p>&copy; 2026 Xeno Plant Haven — Cultivating Earth's Future. Our Cookies Policy grows alongside our digital ecosystem, always respecting your privacy.</p>
+  </div>
+</footer>
+
+<script>
+  // Interactive cookie preference management (simulated UI for educational purposes)
+  // For real implementation, this would integrate with actual cookie control mechanisms.
+  // Here we demonstrate a functional demo that stores user preference in localStorage and shows status.
+  
+  const CONSENT_KEY = 'xeno_cookie_consent';
+  const statusSpan = document.getElementById('consentStatusDisplay');
+  
+  function updateUIStatus() {
+    const saved = localStorage.getItem(CONSENT_KEY);
+    if (saved === 'full') {
+      statusSpan.innerHTML = '✅ All cookies (essential + analytics + marketing) accepted';
+    } else if (saved === 'essential_only') {
+      statusSpan.innerHTML = '🌿 Only essential cookies enabled (non-essential rejected)';
+    } else if (saved === 'custom') {
+      statusSpan.innerHTML = '⚙️ Custom preferences (analytics only, marketing off) — saved';
+    } else {
+      statusSpan.innerHTML = '❓ Not yet set — default essential only (no tracking)';
+    }
+  }
+  
+  // simulate setting consent (this is a front-end demo that would normally communicate with backend/cookie control)
+  function setConsent(type) {
+    localStorage.setItem(CONSENT_KEY, type);
+    updateUIStatus();
+    // In a real implementation, you'd enable/disable actual analytics scripts here
+    console.log(`[Xeno Cookie Consent] Preference set to: ${type}`);
+    // Show a brief toast-like message (simple alert replacement but more gentle)
+    let msg = '';
+    if (type === 'full') msg = 'You accepted all cookies. Analytics and personalization features are active.';
+    else if (type === 'essential_only') msg = 'Only essential cookies are active. No tracking or analytics will run.';
+    else if (type === 'custom') msg = 'Custom settings applied (analytics on, marketing off).';
+    if (msg) {
+      const notif = document.createElement('div');
+      notif.innerText = msg;
+      notif.style.position = 'fixed';
+      notif.style.bottom = '20px';
+      notif.style.left = '20px';
+      notif.style.right = '20px';
+      notif.style.maxWidth = '320px';
+      notif.style.backgroundColor = '#0e3d2b';
+      notif.style.color = '#f0f7e6';
+      notif.style.padding = '12px 20px';
+      notif.style.borderRadius = '60px';
+      notif.style.fontSize = '0.85rem';
+      notif.style.zIndex = '999';
+      notif.style.boxShadow = '0 4px 12px rgba(0,0,0,0.2)';
+      notif.style.fontWeight = '500';
+      document.body.appendChild(notif);
+      setTimeout(() => { notif.style.opacity = '0'; setTimeout(() => notif.remove(), 500); }, 3000);
+    }
+  }
+  
+  document.getElementById('acceptAllBtn')?.addEventListener('click', () => setConsent('full'));
+  document.getElementById('rejectNonEssentialBtn')?.addEventListener('click', () => setConsent('essential_only'));
+  document.getElementById('manageSettingsBtn')?.addEventListener('click', () => {
+    // Simulate custom: in this demo we toggle analytics on, marketing off
+    setConsent('custom');
+    // Optionally open a more detailed modal but for simplicity we set custom
+    alert('⚙️ Custom preference saved: We enabled performance cookies (analytics) but kept marketing cookies off. You can adjust more via browser settings. For full control, see your browser cookie manager.');
+  });
+  
+  // On page load, if no preference stored, we set default essential-only (privacy-first)
+  if (!localStorage.getItem(CONSENT_KEY)) {
+    localStorage.setItem(CONSENT_KEY, 'essential_only');
+  }
+  updateUIStatus();
+  
+  // also ensure that any demo banner or additional logic: ready
+  console.log("🌱 Cookie Preference UI ready — your choices are honored locally.");
+</script>
+</body>
+</html>
